@@ -1,16 +1,16 @@
 {
-  "version": "2.1.0",
-  "versionCode": 2001000,
+  "version": "2.1.1",
+  "versionCode": 2001001,
   "mustUpdate": false,
   "updateContent": {
-    "fileDownloadUrl": "https://github.com/Aigooz/Ehviewer-Refresh/releases/download/2.1.0/EhViewer-Refresh-2.1.0.apk",
-    "title": "新版发布2.1.0",
+    "fileDownloadUrl": "https://github.com/Aigooz/Ehviewer-Refresh/releases/download/2.1.1/EhViewer-Refresh-2.1.1.apk",
+    "title": "新版发布2.1.1（网络加载优化）",
     "content": [
-      "全新 UI 改版：搜索优先首页、连续列表、分组抽屉、常驻详情顶栏与扁平设置页",
-      "修复列表无法进入详情的问题",
-      "优化图片加载性能：提升网络并发、磁盘与解码线程数以及内存缓存上限",
-      "默认预取 11 页，阅读缓存提升至 320MB，翻页更流畅",
-      "版本号采用语义化版本规范（SemVer）：MAJOR.MINOR.PATCH"
+      "修复内置 hosts 指向失效 IP、混入 IPv6 导致单张图长时间卡住的问题，改为 IPv4 优先",
+      "图片连接超时 20s 调整为 10s，坏节点快速失败换路",
+      "缩略图网络并发 6 提升到 8，网格加载更快",
+      "列表滑到剩余几项即提前请求下一页，往下翻不再现等",
+      "版本号 2.1.1（SemVer 补丁号 +1）"
     ]
   }
 }
