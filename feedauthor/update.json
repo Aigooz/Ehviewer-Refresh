@@ -1,15 +1,15 @@
 {
-  "version": "2.2.0",
-  "versionCode": 2002000,
+  "version": "2.3.0",
+  "versionCode": 2003000,
   "mustUpdate": false,
   "updateContent": {
-    "fileDownloadUrl": "https://github.com/Aigooz/Ehviewer-Refresh/releases/download/2.2.0/EhViewer-Refresh-2.2.0.apk",
-    "title": "新版发布2.2.0（预览连续大图阅读）",
+    "fileDownloadUrl": "https://github.com/Aigooz/Ehviewer-Refresh/releases/download/2.3.0/EhViewer-Refresh-2.3.0.apk",
+    "title": "新版发布2.3.0（应用内更新 + 侧栏优化）",
     "content": [
-      "预览页面新增连续大图阅读：每张预览图放大到全宽，按比例从上到下连续排布，往下滑即可看完整本",
-      "默认使用连续大图模式，也可在预览页菜单一键切回网格模式",
-      "使用加载更快的预览图阅读，减少等待完整大图的时间",
-      "版本号 2.2.0（SemVer：新增功能，次版本号 +1）"
+      "更新改为应用内完成：检测到新版本后直接在 App 内下载并调起系统安装，不再跳转 GitHub 手动下载",
+      "首次更新需在系统弹窗中允许“安装未知应用”，之后每次更新都能在应用内一键完成",
+      "清理侧边栏：移除重复的“设置”和点击无反应的占位分组标题，每个菜单项都能正常打开",
+      "版本号 2.3.0（SemVer：新增功能，次版本号 +1）"
     ]
   }
 }
