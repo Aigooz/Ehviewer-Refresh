@@ -1,0 +1,16 @@
+{
+  "version": "2.1.0",
+  "versionCode": 2001000,
+  "mustUpdate": false,
+  "updateContent": {
+    "fileDownloadUrl": "https://github.com/Aigooz/Ehviewer-Refresh/releases/download/2.1.0/EhViewer-Refresh-2.1.0.apk",
+    "title": "新版发布2.1.0",
+    "content": [
+      "全新 UI 改版：搜索优先首页、连续列表、分组抽屉、常驻详情顶栏与扁平设置页",
+      "修复列表无法进入详情的问题",
+      "优化图片加载性能：提升网络并发、磁盘与解码线程数以及内存缓存上限",
+      "默认预取 11 页，阅读缓存提升至 320MB，翻页更流畅",
+      "版本号采用语义化版本规范（SemVer）：MAJOR.MINOR.PATCH"
+    ]
+  }
+}
