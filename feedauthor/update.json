@@ -1,15 +1,15 @@
 {
-  "version": "2.3.1",
-  "versionCode": 2003001,
+  "version": "2.3.2",
+  "versionCode": 2003002,
   "mustUpdate": false,
   "updateContent": {
-    "fileDownloadUrl": "https://github.com/Aigooz/Ehviewer-Refresh/releases/download/2.3.1/EhViewer-Refresh-2.3.1.apk",
-    "title": "新版发布2.3.1（排行榜缩略图修复）",
+    "fileDownloadUrl": "https://raw.githubusercontent.com/Aigooz/Ehviewer-Refresh/main/apk/EhViewer-Refresh-2.3.2.apk",
+    "title": "新版发布2.3.2（应用内更新修复）",
     "content": [
-      "排行榜中的漫画条目现在直接显示封面缩略图，不再只有标题",
-      "缩略图异步加载并复用应用内详情与图片缓存，浏览更流畅",
-      "修复排行榜条目点击跳转，点击条目即可进入作品详情",
-      "版本号 2.3.1（SemVer：缺陷修复，修订号 +1）"
+      "修复应用内更新：不再跳转 GitHub，直接在 App 内下载并调起系统安装",
+      "更新包改从稳定直链下载，并内置多个备用镜像，下载失败可一键重试",
+      "更新下载不再受 E-Hentai 代理/DNS 设置影响",
+      "版本号 2.3.2（SemVer：缺陷修复，修订号 +1）"
     ]
   }
 }
